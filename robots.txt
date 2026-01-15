@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://superb-taffy-a95950.netlify.app/sitemap.xml
